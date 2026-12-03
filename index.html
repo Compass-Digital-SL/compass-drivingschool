@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nine &amp; Three Driving Academy — Confidence starts behind the wheel</title>
+  <meta name="description" content="A concept driving-school website by Compass Digital: manual and automatic courses, an illustrative learning journey and an interactive lesson-booking prototype. Fictional school; demonstration data only.">
+  <meta name="theme-color" content="#141517">
+  <link rel="canonical" href="https://compass-drivingschool.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nine &amp; Three Driving Academy">
+  <meta property="og:title" content="Nine &amp; Three — Confidence starts behind the wheel">
+  <meta property="og:description" content="Concept driving-school site with an interactive lesson-booking prototype. Fictional school, demonstration data only.">
+  <meta property="og:url" content="https://compass-drivingschool.vercel.app/">
+  <meta property="og:image" content="https://compass-drivingschool.vercel.app/assets/og-nine-three.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&amp;family=Overpass+Mono:wght@400;600&amp;family=Overpass:ital,wght@0,300..800;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero-road-lg.webp" imagesrcset="assets/img/hero-road-sm.webp 1000w, assets/img/hero-road-lg.webp 2200w" imagesizes="100vw">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="demo-bar" role="note">
+    <p><span class="demo-bar__tag">Concept demo</span> <span class="demo-bar__long">Nine &amp; Three is a fictional driving school. Courses, prices, instructors and schedules are illustrative, and no real lessons can be booked.</span><span class="demo-bar__short">Fictional school. No real bookings.</span></p>
+  </div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Nine and Three Driving Academy, back to top">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="currentColor" stroke-width="3"/><path d="M2 24h9M37 24h9" stroke="var(--hivis)" stroke-width="4" stroke-linecap="round"/><text x="24" y="30.5" text-anchor="middle" font-family="Big Shoulders Display, sans-serif" font-weight="800" font-size="19" fill="currentColor">&amp;</text></svg>
+      <span class="brand__word">Nine<span class="brand__amp">&amp;</span>Three</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#instructors">Instructors</a></li>
+        <li><a href="#vehicles">Vehicles</a></li>
+        <li><a href="#timetable">Timetable</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--hivis btn--sm header-cta" href="#book" data-book-link>Book a lesson</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-btn><span class="menu-btn__bars" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden data-menu>
+    <nav aria-label="Mobile">
+      <ol>
+        <li><a href="#courses"><span>01</span>Courses</a></li>
+        <li><a href="#journey"><span>02</span>Learning journey</a></li>
+        <li><a href="#instructors"><span>03</span>Instructors</a></li>
+        <li><a href="#vehicles"><span>04</span>Vehicles</a></li>
+        <li><a href="#timetable"><span>05</span>Timetable</a></li>
+        <li><a href="#prepare"><span>06</span>First lesson guide</a></li>
+        <li><a href="#faq"><span>07</span>FAQ</a></li>
+        <li><a href="#contact"><span>08</span>Contact</a></li>
+      </ol>
+    </nav>
+    <div class="mobile-menu__cta">
+      <a class="btn btn--hivis" href="#book" data-book-link>Book a lesson</a>
+      <a class="btn btn--ghost" href="#book" data-book-link data-mode="register">Register as a learner</a>
+    </div>
+  </div>
+
+  <div class="lane-progress" aria-hidden="true"><span class="lane-progress__car" data-lane-car></span></div>
+
+  <main id="main">
+    <!-- A. HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__bg" data-hero-bg>
+        <img src="assets/img/hero-road-lg.webp" srcset="assets/img/hero-road-sm.webp 1000w, assets/img/hero-road-lg.webp 2200w" sizes="100vw" alt="" width="2200" height="1467" fetchpriority="high">
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <svg class="hero__centreline" viewBox="0 0 10 1000" preserveAspectRatio="none" aria-hidden="true"><line x1="5" y1="0" x2="5" y2="1000" data-centreline/></svg>
+
+      <div class="hero__inner">
+        <p class="eyebrow hero__eyebrow" data-hero-fade><span class="eyebrow__dot"></span>Nine &amp; Three Driving Academy</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span>Your journey</span></span>
+          <span class="line"><span>starts <em>here.</em></span></span>
+        </h1>
+        <p class="hero__lede" data-hero-fade>Confidence starts behind the wheel. Calm, structured manual and automatic lessons, from your first time in the driver's seat to the week before your test.</p>
+        <div class="hero__ctas" data-hero-fade>
+          <a class="btn btn--hivis btn--lg" href="#book" data-book-link>Start Learning <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="#courses">Explore Courses</a>
+        </div>
+      </div>
+
+      <figure class="hero__cockpit" data-hero-cockpit>
+        <img src="assets/img/hero-drive-sm.webp" srcset="assets/img/hero-drive-sm.webp 1000w, assets/img/hero-drive-lg.webp 2200w" sizes="(max-width: 900px) 60vw, 30vw" alt="View from a driver's seat towards a highway at dusk, hands on the steering wheel" width="1000" height="563">
+        <figcaption><span class="mono">09:00 · 03:00</span> Hands at nine and three</figcaption>
+      </figure>
+
+      <div class="hero__ticker" aria-hidden="true">
+        <div class="ticker" data-ticker>
+          <span>Manual</span><i></i><span>Automatic</span><i></i><span>Beginner</span><i></i><span>Intensive</span><i></i><span>Refresher</span><i></i><span>Test ready</span><i></i><span>Defensive driving</span><i></i>
+          <span>Manual</span><i></i><span>Automatic</span><i></i><span>Beginner</span><i></i><span>Intensive</span><i></i><span>Refresher</span><i></i><span>Test ready</span><i></i><span>Defensive driving</span><i></i>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#first-step"><span class="sr-only">Scroll to the first step</span><span aria-hidden="true" class="mono">Scroll</span></a>
+    </section>
+
+    <!-- B. THE FIRST STEP -->
+    <section class="first-step" id="first-step" aria-labelledby="first-title" data-first-step>
+      <div class="first-step__head">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>The first step</p>
+        <h2 class="display" id="first-title">From passenger<br>to driver, one lesson at a time.</h2>
+      </div>
+      <div class="first-step__stage">
+        <div class="first-step__media" aria-hidden="true">
+          <img class="fs-img" data-fs-img="0" src="assets/img/step-passenger-sm.webp" srcset="assets/img/step-passenger-sm.webp 1000w, assets/img/step-passenger-lg.webp 2200w" sizes="(max-width: 900px) 100vw, 58vw" alt="" width="1000" height="668" loading="lazy">
+          <img class="fs-img" data-fs-img="1" src="assets/img/step-driver-sm.webp" srcset="assets/img/step-driver-sm.webp 1000w, assets/img/step-driver-lg.webp 2200w" sizes="(max-width: 900px) 100vw, 58vw" alt="" width="1000" height="667" loading="lazy">
+          <img class="fs-img" data-fs-img="2" src="assets/img/step-open-road-sm.webp" srcset="assets/img/step-open-road-sm.webp 1000w, assets/img/step-open-road-lg.webp 2200w" sizes="(max-width: 900px) 100vw, 58vw" alt="" width="1000" height="667" loading="lazy">
+          <div class="gauge" aria-hidden="true"><span class="gauge__fill" data-gauge></span><span class="gauge__ticks"></span></div>
+        </div>
+        <ol class="first-step__phases">
+          <li class="phase" data-phase="0">
+            <span class="phase__num mono">Phase 01</span>
+            <h3>Passenger seat</h3>
+            <p>You've watched other people drive for years. Your first lesson turns that into understanding: what the controls do, where to look, and why a good driver seems calm.</p>
+          </li>
+          <li class="phase" data-phase="1">
+            <span class="phase__num mono">Phase 02</span>
+            <h3>Driver's seat</h3>
+            <p>Quiet roads first. Moving off, steering at nine and three, stopping smoothly. Your instructor sets the pace to your confidence, not a fixed script.</p>
+          </li>
+          <li class="phase" data-phase="2">
+            <span class="phase__num mono">Phase 03</span>
+            <h3>Open road</h3>
+            <p>Junctions, roundabouts, traffic and changing weather, until good decisions feel natural and you're ready to prepare for a test.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- C. COURSES -->
+    <section class="courses" id="courses" aria-labelledby="courses-title">
+      <header class="section-head">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Courses <span class="tag tag--demo">Illustrative</span></p>
+        <h2 class="display" id="courses-title">Seven ways<br>onto the road.</h2>
+        <p class="section-head__lede">Every course below is a fictional example, with illustrative prices in Sri Lankan rupees. Choose a manual or automatic car where both are offered.</p>
+        <div class="filter" role="group" aria-label="Filter courses by transmission">
+          <button type="button" class="chip is-active" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" class="chip" aria-pressed="false" data-filter="manual">Manual</button>
+          <button type="button" class="chip" aria-pressed="false" data-filter="automatic">Automatic</button>
+        </div>
+      </header>
+      <div class="course-list" data-course-list></div>
+      <p class="courses__empty" data-course-empty hidden>No courses match that filter.</p>
+
+      <div class="compare" id="compare">
+        <button class="compare__toggle" type="button" aria-expanded="false" aria-controls="compare-panel" data-compare-toggle>
+          <span>Compare all courses</span><span class="compare__icon" aria-hidden="true"></span>
+        </button>
+        <div class="compare__panel" id="compare-panel" hidden data-compare-panel>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Course comparison table, scrolls sideways">
+            <table class="compare-table" data-compare-table>
+              <caption class="sr-only">Comparison of illustrative courses</caption>
+            </table>
+          </div>
+          <p class="fine">All figures are demonstration data. A real school would set its own prices, lesson lengths and course content.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. JOURNEY -->
+    <section class="journey" id="journey" aria-labelledby="journey-title" data-journey>
+      <div class="journey__pin">
+        <header class="journey__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>The learning journey</p>
+          <h2 class="display" id="journey-title">Six stops.<br>Your pace.</h2>
+          <p class="journey__note">This is a typical route, not a promise. Some learners spend longer at a stop and some move faster. Nobody can guarantee a test result.</p>
+        </header>
+        <div class="journey__road" data-journey-track>
+          <svg class="journey__line" preserveAspectRatio="none" viewBox="0 0 1000 10" aria-hidden="true"><line x1="0" y1="5" x2="1000" y2="5"/></svg>
+          <ol class="stops">
+            <li class="stop">
+              <span class="stop__n">01</span>
+              <div class="stop__sign" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="6" y="10" width="52" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 24h20M16 32h32M16 40h26" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="48" cy="22" r="4" fill="var(--hivis)"/></svg></div>
+              <h3>Register</h3>
+              <p>Tell the school who you are, which car suits you and when you're free. It takes about three minutes.</p>
+            </li>
+            <li class="stop stop--photo">
+              <span class="stop__n">02</span>
+              <img src="assets/img/journey-assessment-sm.webp" alt="An instructor talking with a learner in the front seats of a car" width="800" height="450" loading="lazy">
+              <h3>Initial assessment</h3>
+              <p>A relaxed first drive so your instructor can see where you're starting from, even if that's zero.</p>
+            </li>
+            <li class="stop">
+              <span class="stop__n">03</span>
+              <div class="stop__sign" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="32" r="5" fill="currentColor"/><path d="M10 32h17M37 32h17M32 37v17" stroke="currentColor" stroke-width="3"/><path d="M8 32h5M51 32h5" stroke="var(--hivis)" stroke-width="5" stroke-linecap="round"/></svg></div>
+              <h3>Vehicle controls</h3>
+              <p>Pedals, gears or selector, mirrors, signals and steering, practised until they stop needing your full attention.</p>
+            </li>
+            <li class="stop">
+              <span class="stop__n">04</span>
+              <div class="stop__sign" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 6 58 52H6Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="34" r="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="34" r="2" fill="var(--hivis)"/></svg></div>
+              <h3>Road awareness</h3>
+              <p>Reading the road ahead: hazards, other road users, signs, signals and the space around your car.</p>
+            </li>
+            <li class="stop stop--photo">
+              <span class="stop__n">05</span>
+              <img src="assets/img/journey-practical-sm.webp" alt="An instructor smiling beside a learner who is driving" width="800" height="533" loading="lazy">
+              <h3>Practical driving</h3>
+              <p>Real traffic, varied roads and times of day. Plenty of practice, with honest feedback after every lesson.</p>
+            </li>
+            <li class="stop stop--photo">
+              <span class="stop__n">06</span>
+              <img src="assets/img/journey-test-sm.webp" alt="A learner driver concentrating on the road ahead" width="800" height="533" loading="lazy">
+              <h3>Test preparation</h3>
+              <p>Mock-test routes and the manoeuvres your local test asks for, practised calmly until you feel ready to take it.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. INSTRUCTORS -->
+    <section class="instructors" id="instructors" aria-labelledby="instructors-title">
+      <header class="section-head section-head--split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Meet the instructors <span class="tag tag--demo">Illustrative profiles</span></p>
+          <h2 class="display" id="instructors-title">Patient people<br>in the passenger seat.</h2>
+        </div>
+        <p class="section-head__lede">These four profiles are fictional. The photos are stock portraits of models, not driving instructors, and no qualifications or certifications are claimed.</p>
+      </header>
+      <div class="instructor-grid" data-instructor-grid></div>
+    </section>
+
+    <!-- F. VEHICLES -->
+    <section class="vehicles" id="vehicles" aria-labelledby="vehicles-title">
+      <header class="section-head">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Training vehicles <span class="tag tag--demo">Representative</span></p>
+        <h2 class="display" id="vehicles-title">Two cars.<br>One calm cabin.</h2>
+      </header>
+
+      <article class="vehicle">
+        <figure class="vehicle__media" data-parallax>
+          <img src="assets/img/car-manual-sm.webp" srcset="assets/img/car-manual-sm.webp 1000w, assets/img/car-manual-lg.webp 2200w" sizes="(max-width: 900px) 100vw, 70vw" alt="A dark five-door hatchback parked by the sea at dusk" width="1000" height="563" loading="lazy">
+        </figure>
+        <div class="vehicle__copy">
+          <p class="mono vehicle__code">Car A · Manual</p>
+          <h3>The manual hatch</h3>
+          <p>A compact five-door hatchback with a light clutch. It's forgiving enough for a first hill start, and it's the car you'll learn proper gear changes in.</p>
+          <dl class="spec">
+            <div><dt>Gearbox</dt><dd>5-speed manual</dd></div>
+            <div><dt>Size</dt><dd>Compact hatchback</dd></div>
+            <div><dt>Best for</dt><dd>Manual licences, learners who want flexibility</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="vehicle vehicle--flip">
+        <figure class="vehicle__media" data-parallax>
+          <img src="assets/img/car-automatic-sm.webp" srcset="assets/img/car-automatic-sm.webp 1000w, assets/img/car-automatic-lg.webp 2200w" sizes="(max-width: 900px) 100vw, 70vw" alt="A white five-door hatchback parked against a pale wall" width="1000" height="563" loading="lazy">
+        </figure>
+        <div class="vehicle__copy">
+          <p class="mono vehicle__code">Car B · Automatic</p>
+          <h3>The automatic hatch</h3>
+          <p>The same easy size with no clutch to think about, so you can focus on reading the road. A good choice for nervous starters and refreshers.</p>
+          <dl class="spec">
+            <div><dt>Gearbox</dt><dd>Automatic</dd></div>
+            <div><dt>Size</dt><dd>Compact hatchback</dd></div>
+            <div><dt>Best for</dt><dd>Automatic licences, refreshers, defensive driving</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <div class="details">
+        <figure class="detail">
+          <img src="assets/img/detail-pedals-sm.webp" alt="Three pedals in a car footwell: clutch, brake and accelerator" width="600" height="600" loading="lazy">
+          <figcaption><strong>Dual controls</strong> A real training car would have an instructor-side brake (and clutch in a manual) so your instructor can step in if needed.</figcaption>
+        </figure>
+        <figure class="detail">
+          <img src="assets/img/detail-shifter-sm.webp" alt="Close-up of a five-speed manual gear knob" width="600" height="600" loading="lazy">
+          <figcaption><strong>Gears, demystified</strong> In manual lessons you learn to feel the biting point before you worry about anything else.</figcaption>
+        </figure>
+        <figure class="detail">
+          <img src="assets/img/detail-mirror-sm.webp" alt="A car's side mirror reflecting a tree-lined road" width="600" height="600" loading="lazy">
+          <figcaption><strong>Extra mirrors</strong> Training cars usually carry an extra interior mirror so the instructor sees what you see.</figcaption>
+        </figure>
+      </div>
+      <p class="fine vehicles__fine">Photos show representative cars. They are not the school's vehicles, and no make, model or manufacturer is endorsed. Equipment shown or described is illustrative.</p>
+    </section>
+
+    <!-- G. TIMETABLE TEASER -->
+    <section class="timetable" id="timetable" aria-labelledby="timetable-title">
+      <div class="timetable__bg" aria-hidden="true">
+        <img src="assets/img/schedule-crossing-sm.webp" srcset="assets/img/schedule-crossing-sm.webp 1000w, assets/img/schedule-crossing-lg.webp 2200w" sizes="100vw" alt="" width="1000" height="667" loading="lazy">
+      </div>
+      <div class="timetable__inner">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Training schedule <span class="tag tag--demo">Sample week</span></p>
+        <h2 class="display" id="timetable-title">Six days a week.<br>Six start times a day.</h2>
+        <p class="timetable__lede">Lessons start at fixed times from 08:00. Saturday mornings are popular, and Sundays are for resting. This sample timetable is not real instructor availability.</p>
+        <ol class="week" data-week-strip></ol>
+        <div class="timetable__ctas">
+          <a class="btn btn--hivis btn--lg" href="#book" data-book-link>See timetable &amp; book <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING APP -->
+    <section class="booking" id="book" aria-labelledby="book-title">
+      <header class="booking__head">
+        <div>
+          <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span>Book a lesson <span class="tag tag--demo">Demo</span></p>
+          <h2 class="display display--dark" id="book-title">Choose your lesson.</h2>
+        </div>
+        <div class="booking__notice" role="note">
+          <strong>This is a demonstration.</strong> Nothing is reserved, no account is created and nothing is sent anywhere. Requests are saved only in this browser. Real bookings, instructor calendars, accounts, notifications and payments would need a backend.
+        </div>
+      </header>
+
+      <noscript><p class="booking__noscript">The booking demo needs JavaScript turned on.</p></noscript>
+
+      <div class="app" data-app>
+        <div class="app__top">
+          <div class="mode" role="radiogroup" aria-label="What would you like to do?">
+            <label class="mode__opt"><input type="radio" name="mode" value="book" checked data-mode-input><span>Book a first lesson</span></label>
+            <label class="mode__opt"><input type="radio" name="mode" value="register" data-mode-input><span>Register only</span></label>
+          </div>
+          <button type="button" class="link-btn" data-saved-open>My demo requests <span class="count" data-saved-count>0</span></button>
+        </div>
+
+        <ol class="stepper" data-stepper aria-label="Booking progress"></ol>
+
+        <div class="app__body">
+          <div class="app__main">
+            <div class="app__live sr-only" aria-live="polite" data-live></div>
+            <div data-step-host></div>
+          </div>
+          <aside class="summary" aria-labelledby="summary-title" data-summary>
+            <div class="summary__sticky">
+              <h3 id="summary-title" class="summary__title">Your selection</h3>
+              <dl class="summary__list" data-summary-list></dl>
+              <p class="summary__price"><span>Illustrative price</span><strong data-summary-price>—</strong></p>
+              <p class="fine">Demo prices. No payment is taken.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="app__bar" data-app-bar>
+          <div class="app__bar-info" data-bar-info></div>
+          <div class="app__bar-actions">
+            <button type="button" class="btn btn--ghost-dark" data-back>Back</button>
+            <button type="button" class="btn btn--asphalt" data-next>Continue</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREPARE -->
+    <section class="prepare" id="prepare" aria-labelledby="prepare-title">
+      <header class="section-head section-head--split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Before your first lesson</p>
+          <h2 class="display" id="prepare-title">Nervous?<br>Good. It means you care.</h2>
+        </div>
+        <p class="section-head__lede">A short guide for first-time learners. Rules and documents differ from country to country, so always check what your local licensing authority asks for.</p>
+      </header>
+      <div class="prepare__grid">
+        <div class="checklist">
+          <h3 class="checklist__title">Bring &amp; check</h3>
+          <ul>
+            <li><span class="lane-bullet" aria-hidden="true"></span><div><strong>Your learner permit</strong> or whatever your local authority needs before you can drive on public roads.</div></li>
+            <li><span class="lane-bullet" aria-hidden="true"></span><div><strong>Glasses or contact lenses</strong> if you need them to read a number plate at a distance.</div></li>
+            <li><span class="lane-bullet" aria-hidden="true"></span><div><strong>Flat, thin-soled shoes</strong> so you can feel the pedals. Save heavy boots and sandals for later.</div></li>
+            <li><span class="lane-bullet" aria-hidden="true"></span><div><strong>Water and a little time</strong> before and after. Arriving rushed makes everything harder.</div></li>
+            <li><span class="lane-bullet" aria-hidden="true"></span><div><strong>Questions.</strong> Write down anything you're worried about and ask in the first five minutes.</div></li>
+          </ul>
+        </div>
+        <div class="firsttime">
+          <h3 class="checklist__title">What actually happens</h3>
+          <div class="accordion" data-accordion>
+            <details>
+              <summary>The first ten minutes</summary>
+              <p>You'll start somewhere quiet. Your instructor explains the car, sets up your seat, mirrors and steering position, and talks you through the plan. You won't be thrown into traffic.</p>
+            </details>
+            <details>
+              <summary>If you've never driven before</summary>
+              <p>That's normal. Most first lessons are about moving off, steering and stopping. Your instructor uses the dual controls only if they need to, and explains why when they do.</p>
+            </details>
+            <details>
+              <summary>Manual or automatic?</summary>
+              <p>Learning in a manual usually takes a little longer but lets you drive both types in many countries. An automatic lets you focus on the road sooner. Check how your local licence rules treat each.</p>
+            </details>
+            <details>
+              <summary>After the lesson</summary>
+              <p>You get a short debrief: what went well, one or two things to work on, and what the next lesson will cover.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <header class="section-head">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>FAQ</p>
+        <h2 class="display" id="faq-title">Questions, answered.</h2>
+      </header>
+      <div class="accordion faq__list" data-accordion>
+        <details>
+          <summary>Is Nine &amp; Three a real driving school?</summary>
+          <p>No. It's a fictional brand created by Compass Digital to demonstrate a driving-school website. Courses, prices, instructors, schedules and locations are all illustrative.</p>
+        </details>
+        <details>
+          <summary>What happens when I submit a booking request?</summary>
+          <p>The site shows a confirmation with a demo reference and saves the request in your browser only. No lesson, instructor or vehicle is reserved, and nothing is sent to anyone.</p>
+        </details>
+        <details>
+          <summary>What would a real version need?</summary>
+          <p>A backend with real instructor calendars, learner accounts, email or SMS notifications, payment processing and data-protection controls. This prototype covers only the front-end experience.</p>
+        </details>
+        <details>
+          <summary>How many lessons will I need?</summary>
+          <p>It varies a lot from person to person. A real instructor would give you an estimate after your initial assessment and update it as you progress. No number of lessons guarantees a pass.</p>
+        </details>
+        <details>
+          <summary>Can I choose my instructor?</summary>
+          <p>In the demo, yes. Pick one of the illustrative instructors who is free at your chosen time, or choose "Any available instructor".</p>
+        </details>
+        <details>
+          <summary>Can I cancel or change a demo request?</summary>
+          <p>Use "My demo requests" in the booking section to see your saved requests and clear them. In a real system, cancellation would follow the school's own policy.</p>
+        </details>
+        <details>
+          <summary>What personal details does the form ask for?</summary>
+          <p>Only your name, email, phone number and lesson preferences. It never asks for ID documents, passwords or card details.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- H. FINAL CTA -->
+    <section class="final" id="start" aria-labelledby="final-title">
+      <div class="final__bg" aria-hidden="true">
+        <img src="assets/img/final-road-sm.webp" srcset="assets/img/final-road-sm.webp 1000w, assets/img/final-road-lg.webp 2200w" sizes="100vw" alt="" width="1000" height="667" loading="lazy">
+      </div>
+      <div class="final__inner">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Ready when you are</p>
+        <h2 class="final__title" id="final-title"><span class="line"><span>Take the</span></span><span class="line"><span><em>wheel.</em></span></span></h2>
+        <p class="final__lede">One lesson won't make you a driver, but it starts the journey.</p>
+        <div class="final__ctas">
+          <a class="btn btn--hivis btn--lg" href="#book" data-book-link>Book a lesson <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="#book" data-book-link data-mode="register">Register as a learner</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__media">
+        <img src="assets/img/contact-night-sm.webp" srcset="assets/img/contact-night-sm.webp 800w, assets/img/contact-night-lg.webp 1600w" sizes="(max-width: 900px) 100vw, 40vw" alt="A night highway seen through a car windscreen, lit by streetlights" width="800" height="533" loading="lazy">
+      </div>
+      <div class="contact__body">
+        <p class="eyebrow"><span class="eyebrow__dot"></span>Contact &amp; enquiries</p>
+        <h2 class="display" id="contact-title">Ask us anything.</h2>
+        <p>A fictional school has no phone number or office address. This demo form checks your input but sends nothing.</p>
+        <form class="form contact-form" novalidate data-contact-form>
+          <div class="field">
+            <label for="c-name">Your name <span class="req" aria-hidden="true">*</span></label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required aria-describedby="c-name-err">
+            <p class="field__err" id="c-name-err"></p>
+          </div>
+          <div class="field">
+            <label for="c-email">Email <span class="req" aria-hidden="true">*</span></label>
+            <input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="c-email-err">
+            <p class="field__err" id="c-email-err"></p>
+          </div>
+          <div class="field">
+            <label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic">
+              <option>Courses &amp; prices</option>
+              <option>Choosing manual or automatic</option>
+              <option>Lesson times</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-msg">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="c-msg" name="message" rows="4" maxlength="600" required aria-describedby="c-msg-err"></textarea>
+            <p class="field__err" id="c-msg-err"></p>
+          </div>
+          <p class="fine"><span class="req">*</span> Required</p>
+          <div class="contact-form__actions">
+            <button class="btn btn--hivis" type="submit">Send demo enquiry</button>
+            <a class="btn btn--ghost btn--wa" data-whatsapp aria-disabled="true" role="link"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg><span data-whatsapp-label>WhatsApp (no number set)</span></a>
+          </div>
+          <p class="form__status" role="status" data-contact-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <span class="brand__word">Nine<span class="brand__amp">&amp;</span>Three</span>
+      <p>Confidence starts behind the wheel.</p>
+    </div>
+    <div class="footer__cols">
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#compare" data-open-compare>Compare courses</a></li>
+        <li><a href="#journey">Learning journey</a></li>
+        <li><a href="#instructors">Instructors</a></li>
+      </ul>
+      <ul>
+        <li><a href="#timetable">Timetable</a></li>
+        <li><a href="#book" data-book-link>Book a lesson</a></li>
+        <li><a href="#prepare">First lesson guide</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer__legal">
+      <p>Nine &amp; Three Driving Academy is a fictional brand. All courses, prices, instructors, vehicles, schedules and locations are demonstration data. No real lessons can be booked, and nothing you enter leaves your browser.</p>
+      <p>Photography from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> under the Unsplash License. <a href="CREDITS.md" target="_blank" rel="noopener">Photo credits</a>.</p>
+      <p>Concept website designed &amp; developed by <a href="https://compassdigital.space" target="_blank" rel="noopener">Compass Digital</a></p>
+    </div>
+  </footer>
+
+  <a class="float-book" href="#book" data-book-link data-float-book>Book a lesson</a>
+
+  <dialog class="profile" data-profile aria-labelledby="profile-name">
+    <div class="profile__inner" data-profile-body></div>
+  </dialog>
+
+  <dialog class="saved" data-saved aria-labelledby="saved-title">
+    <div class="saved__inner">
+      <header class="saved__head">
+        <h2 id="saved-title">My demo requests</h2>
+        <button type="button" class="icon-btn" data-saved-close aria-label="Close"><span aria-hidden="true">×</span></button>
+      </header>
+      <p class="fine">These are stored only in this browser (localStorage). Clearing them frees the demo slots again.</p>
+      <div data-saved-list></div>
+      <div class="saved__actions">
+        <button type="button" class="btn btn--ghost-dark btn--sm" data-saved-clear>Clear all demo data</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
